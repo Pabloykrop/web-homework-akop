@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akop-homework</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="relative bg-gray-100">
+  <header class="bg-white shadow-md">
+    <div class="flex items-center justify-center gap-20 p-6">
+      <img src="public/Дом.png" class="w-20" alt="Логотип">
+
+      <div class="flex gap-4 text-sm">
+        <p class="hover:text-[#EF7F04] cursor-pointer">Услуги</p>
+        <p class="hover:text-[#EF7F04] cursor-pointer">Продукция</p>
+        <p class="hover:text-[#EF7F04] cursor-pointer">О компании</p>
+        <p class="hover:text-[#EF7F04] cursor-pointer">Портфолио</p>
+        <p class="hover:text-[#EF7F04] cursor-pointer">Вопрос-Ответ</p>
+        <p class="hover:text-[#EF7F04] cursor-pointer">Контакты</p>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button class="flex items-center gap-2 bg-[#EF7F04] hover:bg-[#bd6304]
+                       text-white rounded-lg px-4 py-3">
+          <img src="public/Линейка.png" alt="">
+          <span>Заявка на замер</span>
+        </button>
+
+        <button class="flex items-center gap-2 bg-[#3B3A63] hover:bg-[#282742]
+                       text-white rounded-lg px-4 py-3">
+          <img src="public/Калькулятор.png" alt="">
+          <span>Заказать расчет</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  
+  <div class="bg-[url('public/Мужики.png')] bg-cover bg-center">
+    <div class="relative flex flex-col md:flex-row justify-center items-start p-30 gap-8">
+
+
+      <div class=" text-white">
+        <h3 class="text-5xl ">
+          <span class="text-[#EF7F04] text-3xl">Окна Хаус -</span><br/>
+          Профессиональный подход<br/>
+          к остеклению
+        </h3>
+
+        <div class="flex flex-row gap-10 relative top-10">
+          <div>
+            <img src="public/Окна.png" alt="">
+            <span class="relative top-3">Современные окна<br/> и балконные конструкции<br/> по доступным ценам</span>
+          </div>
+
+          <div>
+            <img src="public/Руки.png" alt="">
+            <span class="relative top-3">Квалифицированный<br/> подход к решению задач<br/> любой сложности</span>
+          </div>
+
+          <div>
+            <img src="public/Блокнот.png"alt="">
+            <span class="relative top-3">Гарантия<br/> высочайшего качества<br/> нашей продукции</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="bg-white p-6 rounded-lg text-center w-[410px] h-[480px]">
+        <h2 class="text-2xl font-semibold mb-4">
+          Вызвать замерщика на дом
+        </h2>
+
+        <form class="space-y-4">
+          <input type="text" placeholder="Представьтесь, пожалуйста"
+                class="w-full border-2 border-gray-300 rounded p-2">
+
+          <input type="tel" placeholder="Номер телефона"
+                class="w-full border-2 border-gray-300 rounded p-2">
+
+          <input type="email" placeholder="E-mail"
+                class="w-full border-2 border-gray-300 rounded p-2">
+
+          <div class="flex items-center gap-2 text-sm">
+            <img src="public/Галочка.png"alt="">
+            <span>Согласен на обработку персональных данных<br/> в соответствии с политикой конфиденциальности</span>
+          </div>
+
+          <button type="submit"
+                  class="w-[200px] h-[60px] text-white bg-[#EF7F04] rounded-md py-2 mt-2 hover:bg-[#bd6304] transition-colors">
+            Отправить заявку
+          </button>
+
+           <img src="public/Рулетка.png" class="w-190 absolute left-[980px]" alt="">
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
